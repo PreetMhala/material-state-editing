@@ -1,0 +1,35 @@
+# Large binary / dataset files
+*.tar.gz
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Rendered dataset images (too large for git)
+intensity_*.png
+reference_clean.png
+gt_intensity_*.png
+predicted_*.png
+
+# Logs and CSV results
+*.csv
+training_log.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+*.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.vscode/
+.idea/
